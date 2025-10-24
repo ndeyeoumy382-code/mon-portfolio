@@ -1,0 +1,59 @@
+*{
+   margin: 1%;
+   padding: 0%;
+    background-color:olivedrab;
+    image-rendering: center;
+} 
+
+body{
+
+font-family: "Roboto", sans-serif;
+}
+
+.img{
+   margin: 8px;
+   border: 1px solid #000;
+}
+
+
+.h1{
+   
+   text-align: center;
+   color: white;
+}
+
+#recherche{
+
+   display:inline-block;
+   width: 200px;
+   height: 30px;
+   padding: 10px;
+   font-size: 16px;
+   border: 1px solid #ccc;
+}
+
+
+button[type=submit] { 
+
+   display: inline-block;
+   height: 30px;
+   padding: 10px;
+   font-size: 16px;
+   border: none;
+   background-color:  #4CAF50;
+   color: #fff;
+   cursor: pointer;
+}
+
+h1{
+
+   text-align: center;
+}
+
+
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
